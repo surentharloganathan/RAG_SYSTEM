@@ -1,0 +1,7 @@
+
+Artificial Intelligence (AI) is transforming the way people interact with technology.
+It enables computers to perform tasks that normally require human intelligence, such as
+understanding language, recognizing images, and making decisions. AI is widely used in
+healthcare, finance, education, and transportation. As AI continues to evolve, it is
+creating new opportunities for innovation while also raising important ethical and
+security considerations.

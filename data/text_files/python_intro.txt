@@ -1,0 +1,5 @@
+ Python is a powerful and beginner-friendly programming language. It is widely used in
+web development, data science, machine learning, automation, and artificial intelligence.
+Python has a simple syntax that makes it easy to read and write. Popular libraries such
+as NumPy, Pandas, Matplotlib, and LangChain make Python one of the most versatile
+programming languages available today.
